@@ -1,0 +1,19 @@
+ENTREGA FINAL - REPORTE DE PRODUCCION RURAL
+=======================================================
+Total de registros analizados: 417
+Total general de produccion: 56167
+Finca destacada: La Esperanza (11277)
+
+Totales por finca:
+- Buenavista: 7600
+- El Porvenir: 9870
+- El Progreso: 11096
+- La Esperanza: 11277
+- La Pradera: 8096
+- Santa Rita: 8228
+
+Mejoras aplicadas:
+- Escribe aqui las mejoras que aplicaste despues de la retroalimentacion.
+
+Transferencia:
+- Explica en que otro contexto podrias aplicar este aprendizaje.

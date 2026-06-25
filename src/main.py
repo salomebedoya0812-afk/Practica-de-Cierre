@@ -1,15 +1,9 @@
 from pathlib import Path
 import csv
 
-# SEMANA 16 - PRACTICA GUIADA DE CIERRE
-# Este archivo contiene errores intencionales.
-# Tu tarea es ejecutar, leer mensajes, corregir, probar y documentar.
+BASE_DIR = Path(__file__).resolve().parent.parent 
 
-# ERROR 1: revisa si BASE_DIR apunta a la raiz del proyecto.
-BASE_DIR = Path(__file__).resolve().parent
-
-# ERROR 2: revisa si el nombre del archivo CSV coincide con la carpeta data.
-DATA_FILE = BASE_DIR / 'data' / 'produccion.csv'
+DATA_FILE = BASE_DIR / 'data' / 'produccion_final.csv'
 REPORTS_DIR = BASE_DIR / 'reportes'
 REPORT_FILE = REPORTS_DIR / 'reporte_final.txt'
 
@@ -19,15 +13,13 @@ def cargar_datos(ruta):
     with open(ruta, encoding='utf-8') as archivo:
         lector = csv.DictReader(archivo)
         for fila in lector:
-            # ERROR 3: revisa el nombre real de la columna de cantidad en el CSV.
-            fila['cantidad'] = int(fila['cantidad_producida'])
+            fila['cantidad'] = int(fila['cantidad']) 
             registros.append(fila)
     return registros
 
 
 def filtrar_registros_validos(registros):
-    # ERROR 4: revisa si la columna estado existe en el CSV.
-    return [r for r in registros if r['estado'] == 'valido']
+    return [r for r in registros if r['cantidad'] > 0] 
 
 
 def calcular_totales_por_finca(registros):
@@ -62,9 +54,10 @@ def construir_reporte(registros, totales):
 
 
 def guardar_reporte(texto):
-    # ERROR 5: si la carpeta reportes no existe o la ruta esta mal, el reporte no se guardara.
+    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+
     with open(REPORT_FILE, 'w', encoding='utf-8') as archivo:
-        archivo.write(texto)
+        archivo.write(texto) 
 
 
 def main():

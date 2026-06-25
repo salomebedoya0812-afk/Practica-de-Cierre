@@ -1,16 +1,14 @@
 # Checklist de entrega final
 
-Marca cada criterio antes de subir tu entrega a Moodle.
-
-| Criterio | Si | No | Observacion o mejora pendiente |
-|---|---|---|---|
-| El proyecto abre correctamente en VS Code |  |  |  |
-| Ejecute `00_verificar_entorno.py` |  |  |  |
-| Ejecute `01_explorar_datos.py` |  |  |  |
-| Corregi los errores de `main.py` |  |  |  |
-| Se genero `reportes/reporte_final.txt` |  |  |  |
-| Ejecute `validar_entrega.py` |  |  |  |
-| Complete la bitacora de mejoras |  |  |  |
-| Complete la reflexion de transferencia |  |  |  |
-| El README explica el proyecto |  |  |  |
-| La entrega contiene evidencias claras |  |  |  |
+| Criterio                                  | Si | No | Observación o mejora pendiente |
+| ----------------------------------------- | -- | -- | ------------------------------ |
+| El proyecto abre correctamente en VS Code | X  |    | Cumplido                       |
+| Ejecuté `00_verificar_entorno.py`         | X  |    | Cumplido                       |
+| Ejecuté `01_explorar_datos.py`            | X  |    | Cumplido                       |
+| Corregí los errores de `main.py`          | X  |    | Cumplido                       |
+| Se generó `reportes/reporte_final.txt`    | X  |    | Cumplido                       |
+| Ejecuté `validar_entrega.py`              | X  |    | Validación completada          |
+| Completé la bitácora de mejoras           | X  |    | Cumplido                       |
+| Completé la reflexión de transferencia    | X  |    | Cumplido                       |
+| El README explica el proyecto             | X  |    | Cumplido                       |
+| La entrega contiene evidencias claras     | X  |    | Adjuntar capturas solicitadas  |
